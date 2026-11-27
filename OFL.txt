@@ -1,0 +1,11 @@
+Now typeface (Now Regular, Now Bold)
+
+Copyright (c) 2015, Alfredo Marco Pradil (<http://behance.net/pradil | ammpradil@gmail.com>),
+with Reserved Font Name Now.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+Full license text: https://openfontlicense.org/open-font-license-official-text/
+
+The font files in this folder (Now-Regular.woff, Now-Bold.woff) are the original
+Now fonts (Version 1.200) converted to WOFF format without changes to the glyphs.
+Used on lumastudija.lt.
